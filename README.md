@@ -1,6 +1,7 @@
 # Microsoft Ramdisk.sys Arbitrary Physical Memory Read/Write PoC
 
 PoC for a Windows `ramdisk.sys` vulnerability.
+Tested on Windows 11 25H2 and Windows 10 22H2; the vulnerability remains exploitable on the latest versions of Windows (unless Microsoft has updated the ramdisk).
 
 ## Vulnerability
 
